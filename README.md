@@ -80,7 +80,7 @@ https://codepen.io/sarvaiyaparthraj/pen/GgrrvEW
 Advanced logic-based practice project.
 
 
-
+Video Link:- https://drive.google.com/drive/home
 
 
 # 🚀 JavaScript Mini Projects Collection (20 Questions)
